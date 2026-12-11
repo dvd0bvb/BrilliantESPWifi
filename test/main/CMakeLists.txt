@@ -1,0 +1,15 @@
+idf_component_register(
+  SRCS
+    "main.cpp"
+    "DriverTests.cpp"
+    "ScannerTests.cpp"
+    "WifiErrorTests.cpp"
+  REQUIRES 
+    BrilliantESPWifi
+  PRIV_REQUIRES
+    unity
+    BrilliantESPNetif
+  PRIV_INCLUDE_DIRS
+    "../../src"
+  WHOLE_ARCHIVE
+)

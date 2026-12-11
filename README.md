@@ -1,0 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) <a href="https://www.buymeacoffee.com/dvd0bvb" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height:20px !important;width: 80px !important;" ></a>
+
+BrilliantESPWifi is a modern C++ wrapper around ESP-IDF's `esp_wifi` driver. Its RAII-managed `Driver` provides Wi-Fi driver lifecycle, operating-mode, station and access-point configuration, and connection-request operations. `create()` reports initialization errors with `std::expected`; other synchronous operations report errors with `std::error_code`. A connection request does not wait for Wi-Fi or IP events; applications observe those events separately.
+
+The component also provides `Scanner`, which performs asynchronous scans and copies discovered access points into a caller-provided buffer. It uses the ESP event loop to observe scan completion and restores the previous Wi-Fi mode afterward. ESP-NETIF setup and ownership remain the application's responsibility; this component does not create or manage network interfaces.

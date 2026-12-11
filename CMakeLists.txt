@@ -1,0 +1,11 @@
+idf_component_register(
+  SRCS
+    src/Driver.cpp
+    src/Scanner.cpp
+  INCLUDE_DIRS
+    "include"
+  REQUIRES 
+    esp_wifi
+    BrilliantESPNvs
+    BrilliantESPEventAwaitable
+)

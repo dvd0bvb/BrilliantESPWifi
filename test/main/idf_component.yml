@@ -1,0 +1,6 @@
+dependencies:
+  idf: ">=6.1"
+  BrilliantESPWifi:
+    path: ../..
+  BrilliantESPNetif:
+    git: https://github.com/dvd0bvb/BrilliantESPNetif
